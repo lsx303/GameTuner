@@ -1,0 +1,26 @@
+{
+  "film": "o2c-sample",
+  "role": "O2c 授权圈 · 视觉语言验证样片",
+  "style": "dark-keynote",
+  "duration": 16.0,
+  "fps": 60,
+  "size": [1920, 1080],
+  "accent": "#B7F34A",
+  "warn": "#FF5A5F",
+  "note": "时长等成片口播（RAV）锁定后重算，本文件只是样片定义。ffmpeg 用 enable='between(t,start,end)' 读取。",
+  "segments": [
+    { "id": "ring",     "start": 0.55,  "end": 2.25,  "content": "边界顺时针画出，圈内极淡填充" },
+    { "id": "rows",     "start": 1.55,  "end": 2.60,  "content": "六行配置进入（间隔 0.085s）" },
+    { "id": "lit1",     "start": 2.95,  "end": 3.40,  "content": "阴影质量亮起（强调色竖条 + 发光）" },
+    { "id": "flip1",    "start": 3.40,  "end": 3.86,  "content": "值 高 → 中" },
+    { "id": "fly1",     "start": 4.55,  "end": 6.05,  "content": "第一项飞入圈内，压缩为 token" },
+    { "id": "fly2",     "start": 6.95,  "end": 7.95,  "content": "第二项同语法，加速" },
+    { "id": "hit1",     "start": 8.35,  "end": 8.77,  "content": "未学习键撞边界被弹开（1）" },
+    { "id": "hit2",     "start": 9.15,  "end": 9.57,  "content": "（2）" },
+    { "id": "hit3",     "start": 9.95,  "end": 10.37, "content": "（3）" },
+    { "id": "hit4",     "start": 10.70, "end": 11.12, "content": "（4）" },
+    { "id": "seal",     "start": 11.55, "end": 12.15, "content": "圈闭合：白光跑一圈 + 外侧刻度" },
+    { "id": "dim",      "start": 11.85, "end": 12.95, "content": "圈外压黑 62%，未学键隐去" },
+    { "id": "hold",     "start": 12.95, "end": 16.00, "content": "静止 + 极慢推近，圈内只剩两项" }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "example-ue5-game",
+  "name": "Example UE5 Game（模板，未验证）",
+  "engine": "unreal5",
+  "engineVersions": ["5.3"],
+  "match": {
+    "exeNames": ["ExampleGame-Win64-Shipping.exe"],
+    "steamAppIds": ["000000"],
+    "projectNames": ["ExampleGame"],
+    "installDirNames": ["ExampleGame"]
+  },
+  "configFiles": [{ "kind": "GameUserSettings", "relativePath": "GameUserSettings.ini" }],
+  "settings": [
+    {
+      "section": "/Script/Engine.GameUserSettings",
+      "key": "sg.TextureQuality",
+      "label": "纹理质量",
+      "description": "贴图分辨率与流送等级。",
+      "kind": "int",
+      "min": 0,
+      "max": 3,
+      "tiers": { "low": "0", "medium": "1", "high": "2", "epic": "3" },
+      "heuristic": false,
+      "source": "UE5 ScalabilityGroups"
+    },
+    {
+      "section": "/Script/Engine.GameUserSettings",
+      "key": "sg.ShadowQuality",
+      "label": "阴影质量",
+      "description": "阴影贴图分辨率。",
+      "kind": "int",
+      "min": 0,
+      "max": 3,
+      "tiers": { "low": "0", "medium": "1", "high": "2", "epic": "3" },
+      "heuristic": false,
+      "source": "UE5 ScalabilityGroups"
+    },
+    {
+      "section": "/Script/Engine.GameUserSettings",
+      "key": "sg.PostProcessQuality",
+      "label": "后处理质量",
+      "description": "泛光、景深等后处理开销。",
+      "kind": "int",
+      "min": 0,
+      "max": 3,
+      "tiers": { "low": "0", "medium": "1", "high": "2", "epic": "3" },
+      "heuristic": false,
+      "source": "UE5 ScalabilityGroups"
+    },
+    {
+      "section": "/Script/Engine.GameUserSettings",
+      "key": "sg.EffectsQuality",
+      "label": "特效质量",
+      "description": "粒子与半透明特效复杂度。",
+      "kind": "int",
+      "min": 0,
+      "max": 3,
+      "tiers": { "low": "0", "medium": "1", "high": "2", "epic": "3" },
+      "heuristic": false,
+      "source": "UE5 ScalabilityGroups"
+    },
+    {
+      "section": "/Script/Engine.GameUserSettings",
+      "key": "sg.ViewDistanceQuality",
+      "label": "视距",
+      "description": "远景细节与 LOD 距离。",
+      "kind": "int",
+      "min": 0,
+      "max": 3,
+      "tiers": { "low": "0", "medium": "1", "high": "2", "epic": "3" },
+      "heuristic": false,
+      "source": "UE5 ScalabilityGroups"
+    },
+    {
+      "section": "/Script/Engine.GameUserSettings",
+      "key": "FrameRateLimit",
+      "label": "帧率上限",
+      "description": "0 表示不限制。",
+      "kind": "float",
+      "min": 0,
+      "max": 1000,
+      "tiers": { "low": "60", "medium": "120", "high": "0", "epic": "0" },
+      "heuristic": false,
+      "source": "UE GameUserSettings"
+    }
+  ],
+  "verified": false,
+  "verifiedAt": null,
+  "verifiedBy": null,
+  "evidence": "模板条目：用于演示白名单格式，没有在任何真实游戏上验证。",
+  "notes": "复制本文件并把 id、匹配规则、参数与验证信息替换为你实际验证过的游戏，才能用于写入。"
+}

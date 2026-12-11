@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "画质调节助手",
+    "description": "读取、分析并安全管理 Windows 上 Unreal Engine 4/5 游戏的画质配置。每次写入都需要审批、已验证的白名单、备份和哈希校验。",
+    "detail": "docs/DETAIL.md"
+  }
+}

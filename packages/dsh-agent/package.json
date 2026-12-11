@@ -1,0 +1,28 @@
+{
+  "name": "@game-tuner/dsh-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game Tuner agent bundle: registers game_* tools in a DSH SDK runtime (no Web UI)",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "node ../../scripts/build-agent-bundle.mjs"
+  },
+  "dependencies": {
+    "@game-tuner/core": "workspace:*",
+    "@game-tuner/dsh-bundle": "workspace:*"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

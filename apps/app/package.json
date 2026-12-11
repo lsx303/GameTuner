@@ -1,0 +1,23 @@
+{
+  "name": "@game-tuner/app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game Tuner desktop app shell: panel + chat over a hidden DSH SDK runtime",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "server": "node server.mjs"
+  },
+  "dependencies": {
+    "@game-tuner/core": "workspace:*",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "vite": "^7.0.0"
+  }
+}

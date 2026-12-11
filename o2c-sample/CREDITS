@@ -1,0 +1,27 @@
+# CREDITS — O2c 授权圈样片
+
+本片所有画面均由代码实时绘制（Canvas 2D），无实拍素材、无第三方影像、无音乐。
+
+## 代码
+
+- 绘制引擎：`engine.js`，取自 lemo-opuscar 风格库 `styles/dark-keynote/demo/engine.js`
+  Copyright (c) 2026 Lemomo (LemoLab) · MIT · https://github.com/lemomo-ai/lemo-opuscar
+  本项目内的副本仅改动了库导入路径（`core/lib.js`）。
+- 工具函数：lemo-opuscar `core/lib.js`（同上，MIT）。
+- 场景代码 `scene.js`、时间轴 `timeline.json`、`TREATMENT.md`：为本片新写，属于本项目。
+
+## 字体
+
+- **Inter**（variable，拉丁字母与数字）· SIL Open Font License 1.1 · 经 @fontsource/inter 5.0.20 取得 woff2，本地自托管于 `fonts/Inter-var.woff2`。许可全文：`fonts/OFL-inter.txt`
+- **JetBrains Mono**（variable，键名与数值）· SIL Open Font License 1.1 · 经 @fontsource-variable/jetbrains-mono 5.0.20 取得，本地自托管于 `fonts/JBMono-var.woff2`。许可全文：`fonts/OFL-jetbrainsmono.txt`
+- **Noto Sans SC**（中文）· SIL Open Font License 1.1 · 使用系统已安装的 `NotoSansSC-VF.ttf`，未随附文件。
+
+## 工具链
+
+- 渲染：lemo-opuscar `core/render`（Node + Playwright + chrome-headless-shell + ffmpeg），MIT。
+- 编码：ffmpeg / libx264。
+
+## 内容
+
+- 片中的配置键名取自《霍格沃茨之遗》设置界面上真实存在的选项（阴影质量、纹理质量、可视距离、特效质量、垂直同步、抗锯齿），仅作为键名示例使用。
+- 不出现任何帧率数字、性能提升百分比、数量统计；不含真实用户数据、账号、密钥。

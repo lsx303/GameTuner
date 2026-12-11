@@ -1,0 +1,12 @@
+# Game Tuner 的 Profile 覆盖层。
+#
+# 应用顺序在所有 bundle 之后；这里是顶层 YAML 数组，支持按 id 覆盖配置、
+# 禁用条目与 insert。示例：
+#
+# - id: game-tuner
+#   config:
+#     dataDir: D:\GameTunerData
+#     knowledgeDir: D:\画质调节助手\knowledge\games
+#
+# 不覆盖任何条目时保持空数组。
+[]

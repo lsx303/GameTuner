@@ -1,0 +1,36 @@
+{
+  "name": "game-tuner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game Tuner - Windows 游戏画质调节助手 (DSH Web App)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "pnpm run build:core && pnpm run build:ui",
+    "build:core": "pnpm --filter @game-tuner/core build",
+    "build:ui": "pnpm --filter @game-tuner/ui build",
+    "test": "pnpm --filter @game-tuner/core test",
+    "test:coverage": "pnpm --filter @game-tuner/core test:coverage",
+    "typecheck": "pnpm -r exec tsc -p tsconfig.json --noEmit",
+    "check:bundle": "node --check packages/dsh-bundle/index.js && node --check packages/dsh-bundle/api.js && node --check packages/dsh-bundle/client.js",
+    "test:client": "node scripts/client-smoke.mjs",
+    "verify": "pnpm run test && pnpm run build:core && pnpm run build:ui && pnpm run check:bundle && pnpm run test:client",
+    "dev:ui": "pnpm --filter @game-tuner/ui dev",
+    "preview:ui": "pnpm --filter @game-tuner/ui preview",
+    "agent:build": "node scripts/build-agent-bundle.mjs",
+    "sdk:setup": "node scripts/setup-sdk-profile.mjs",
+    "app:build": "pnpm --filter @game-tuner/app build",
+    "app:launch": "node scripts/launch-app.mjs",
+    "installer:build": "node scripts/build-installer.mjs",
+    "cli": "node packages/core/dist/cli.js"
+  },
+  "devDependencies": {
+    "@esbuild/win32-x64": "^0.28.2",
+    "@types/node": "^24.0.0",
+    "esbuild": "^0.28.2",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.0"
+  }
+}

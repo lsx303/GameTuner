@@ -1,0 +1,31 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+.vite/
+*.tsbuildinfo
+apps/ui/dist/
+packages/*/dist/
+
+# local tooling / package store (kept out of version control)
+.tmp/
+.pnpm-store/
+.pnpm-cache/
+.install*.log
+
+# desktop app runtime (sessions, icons, edge profile)
+runtime/
+
+# 视频制作素材（体积大，不入库；单个 ProRes 文件 114MB 超过 GitHub 100MB 限制）
+介绍视频制作/素材/
+介绍视频制作/*.png
+介绍视频制作/*_sheet.png
+介绍视频制作/remotion-kit/out/
+介绍视频制作/remotion-kit/node_modules/
+o2c-sample/out/
+o2c-sample/stills/
+
+# 内部工作记录（含本机路径与决策过程，不公开）
+.workbuddy/

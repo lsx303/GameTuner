@@ -1,0 +1,13 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+# pnpm 11 reads these settings from pnpm-workspace.yaml (not package.json).
+# esbuild ships a native binary and needs its install script.
+allowBuilds:
+  esbuild: true
+# Flatten every dependency into the root node_modules. Junction paths are not
+# resolved to their real location in this environment, so a deep store layout
+# would make transitive imports fail.
+shamefullyHoist: true
+storeDir: D:\画质调节助手\.pnpm-store

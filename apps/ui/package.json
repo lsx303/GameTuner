@@ -1,0 +1,24 @@
+{
+  "name": "@game-tuner/ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game Tuner React UI (standalone Vite prototype and DSH client entry)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "@game-tuner/core": "workspace:*",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.0.0"
+  }
+}

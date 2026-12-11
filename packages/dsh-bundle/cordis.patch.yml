@@ -1,0 +1,3 @@
+- insert:
+    - id: game-tuner
+      name: '@game-tuner/dsh-bundle'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Game Tuner",
+    "description": "Read, analyze and safely tune Unreal Engine 4/5 graphics settings on Windows. Every write needs approval, a verified whitelist entry, a backup and a hash check.",
+    "detail": "docs/DETAIL.md"
+  }
+}
